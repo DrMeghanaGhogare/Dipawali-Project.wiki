@@ -26,15 +26,13 @@ This research presents a **YouTube Transcript Summarizer**, an application utili
 
 Existing methodologies for video content summarization span **extractive** and **abstractive** approaches. Extractive techniques select key sentences from the text verbatim, while abstractive techniques generate novel phrasings that convey the same meaning in a more concise form. The latter is computationally intensive but more suitable for applications where brevity is critical without sacrificing coherence.
 
-Recent works, such as by **Yadav et al.** [1] and **Kumar et al.** [2], have applied **transformer-based models** and **sequence-to-sequence architectures** for summarizing video transcripts. While effective, these solutions are limited in cases where no transcript is available. Our approach addresses this by employing ASR to transcribe audio content, followed by summarization through **Google’s NLP API**, thus enhancing accessibility for a wider range of videos.
+In recent years, advancements in natural language processing (NLP), automatic speech recognition (ASR), and text summarization techniques have enabled significant strides in transforming unstructured multimedia content into structured formats. According to Liu et al. (2020), pre-trained language models like BERT, GPT, and T5 have revolutionized text processing capabilities by enabling sophisticated context-aware summarization, sentiment analysis, and extraction tasks, much of the research focuses on single-modal text summarization, with limited integration across modalities such as audio, video, and textual data. Thus, there is a need to build models that can seamlessly convert audiovisual content—specifically YouTube videos—into detailed, text-based outputs for various applications in education, research, and content archiving.
+
+ works, such as by **Yadav et al.** [1] and **Kumar et al.** [2], have applied **transformer-based models** and **sequence-to-sequence architectures** for summarizing video transcripts. While effective, these solutions are limited in cases where no transcript is available. The prosed approach  addresses this by employing ASR to transcribe audio content, followed by summarization through **Google’s NLP API**, thus enhancing accessibility for a wider range of videos.
 
 Certainly! Here’s an enhanced, more technical literature review section with references from international authors to bolster the project's justification. I will provide a comprehensive explanation of how advancements in various subfields of NLP, video summarization, and speech recognition create a compelling case for developing the YouTube Video Transcript to Detailed Notes Converter.
 
----
 
-### Literature Review
-
-In recent years, advancements in natural language processing (NLP), automatic speech recognition (ASR), and text summarization techniques have enabled significant strides in transforming unstructured multimedia content into structured formats. According to Liu et al. (2020), pre-trained language models like BERT, GPT, and T5 have revolutionized text processing capabilities by enabling sophisticated context-aware summarization, sentiment analysis, and extraction tasks, much of the research focuses on single-modal text summarization, with limited integration across modalities such as audio, video, and textual data. Thus, there is a need to build models that can seamlessly convert audiovisual content—specifically YouTube videos—into detailed, text-based outputs for various applications in education, research, and content archiving.
 
 **Speech Recognition in Video Summarization**  
 ASR models like DeepSpeech and Wav2Vec have demonstrated state-of-the-art performance in transcribing spoken content with high accuracy. Chen et al. (2020) noted that while ASR is highly accurate in isolated domains, multi-speaker environments such as YouTube videos require robust adaptation techniques to handle overlapping speech, speaker diarization, and background noise . Luo et) further emphasized that ASR, coupled with context-aware attention mechanisms, can enhance understanding of spoken text within multimedia content . Thus, integratih summarization models is crucial for converting long YouTube videos into meaningful, concise notes without loss of context.
@@ -52,8 +50,6 @@ In the educational sector, summarization models specifically tuned for domain-sp
 Given the URL of video content on educational platforms like YouTube, the proposed project addresses a critical gap by offering a solution that automates and refines transcript conversion into comprehensive notes. Existing tools, such as YouTube’s auto-captioning, fall short in producing usable notes because they lack sophisticated summarization techniques to contextualize the speech or address educational nuances (Lin & Hovy, 2003) . Furthermore, since the educational content in these videos is often lengthy annual summarization is impractical, creating a pressing need for an AI-driven system that can autonomously generate accurate, coherent, and domain-specific summaries.
 
 
-In summary, the proposed YouTube Video Transcript to Detailed Notes Converter is well-aligned with the latest advancements in NLP, multi-modal fusion, and domain-specific summarization. By leveraging state-of-the-art ASR, multi-modal attention mechanisms, and transformer-based models for abstractive summarization, this project aims to address a gap in accessible, structured, and contextually rich content for learners and professionals alike.
----
 
 ### III. Methodology
 
@@ -86,6 +82,8 @@ The retrieved or transcribed text is then processed by **Google NLP API**’s ab
 The **YouTube Transcript Summarizer** was evaluated on a dataset comprising both educational and general-purpose videos to assess its performance. Evaluation metrics included **content retention rate**, **information density**, and **processing latency**. The system demonstrated effective summarization on videos with accessible transcripts and reliable ASR accuracy on videos without subtitles. The 250-word cap was deemed adequate for capturing essential content, as confirmed through qualitative user feedback.
 
 Quantitative analysis of the ASR and summarization processes revealed that, on average, the summarization pipeline achieves an **85% content retention rate** for videos with transcripts and **78% for ASR-derived transcripts**. The application’s PDF export feature and translation functionalities were particularly well-received, providing users with flexible options for content review and retention.
+
+![image](https://github.com/user-attachments/assets/28f4599f-b071-4b2e-931e-56888acd1187)
 
 ---
 
